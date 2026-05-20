@@ -1,0 +1,19 @@
+# OS / editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# Common archive/export scratch files
+*.zip
+*.rar
+*.7z
+
+# Design tool local cache files
+*.psb.tmp
+*.psd.tmp
